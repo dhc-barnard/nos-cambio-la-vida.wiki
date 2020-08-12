@@ -5,13 +5,13 @@ Save a file for each narrative you edit using the standard Jekyll convention of 
 
 ## Metadata for Jekyll
 
-The layout should always be `narrative`.   
+The layout should always be `narrative`. Replace the title and author with information from the narrative.
 
 
-`---`
-`layout: narrative`
-`title: "The Story of a Rose"`
-`author: Rosa Joseph`
+`---`   
+`layout: narrative`   
+`title: "The Story of a Rose"`  
+`author: Rosa Joseph`  
 `---`
 
 ## Biographical Note
