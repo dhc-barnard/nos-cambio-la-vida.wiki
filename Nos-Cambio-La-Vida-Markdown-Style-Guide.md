@@ -7,24 +7,24 @@ Save a file for each narrative you edit using the standard Jekyll convention of 
 
 The layout should always be `narrative`.   
 
-`
----
-layout: narrative
-title: "The Story of a Rose"
-author: Rosa Joseph
----
-`
+
+`---`
+`layout: narrative`
+`title: "The Story of a Rose"`
+`author: Rosa Joseph`
+`---`
+
 ## Biographical Note
 
 Each autobiographical narrative begins with information about the author that is important to retain in this translated, digital edition. Example:
 
-`
----
-## Biographical Note
 
-Pedro Luis Novas Firsen (1985) Batey Bombita, Barahona. He attends university. Has two children. He currently works as a substitute teacher in his community.
----
-` 
+`---`
+`## Biographical Note`
+
+`Pedro Luis Novas Firsen (1985) Batey Bombita, Barahona. He attends university. Has two children. He currently works as a substitute teacher in his community.`
+`---`
+ 
 
 ## Horizontal Lines (also known as Horizontal Rules)
 
@@ -50,13 +50,10 @@ The footnote itself should then appear at the end of the document:
 
 With each additional footnote within your story, the number should go up one. For example, the next footnote in this story would read:
 
-`she works as a maid[^fn2]   
-...  
-[^fn2]: Domestic employee`
+`she works as a maid[^fn2]`   
+`...`
+`[^fn2]: Domestic employee`
 
-## Horizontal Rules
-
-`---`
 
 ## Poetry
 
