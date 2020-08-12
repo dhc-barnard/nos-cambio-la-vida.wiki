@@ -36,13 +36,22 @@ _`Pedro Luis Novas Firsen (1985) Batey Bombita, Barahona. He attends university.
 
 ## Headings
 
-It is rare that you will need to use a heading in formatting a narrative. 
+It is rare that you will need to use a heading in formatting a narrative. If you do need to add a heading, begin with a second-level heading and use the following notation:
+
+`## Heading 2`
+
+If you need to use additional sub-headings, the notation is:
+
+`### Heading 3`  
+`#### Heading 4`  
+`##### Heading 5`  
+`###### Heading 6`   
 
 ## Italics and Bold
 
-The narratives make frequent use of italics. To italicize a word in Markdown use the following notation: `_word_`. Use the same notation for italicizing large portions of text, for example, like in the biographical note section. The first underscore indicates with italics should start, and the second where it should end. 
+The narratives make frequent use of italics. To italicize a word in Markdown use the following notation: `_word_`, which will appear as _word_. Use the same notation for italicizing large portions of text, for example, like in the biographical note section. The first underscore indicates with italics should start, and the second where it should end. 
 
-To bold text use `**word**`.
+To bold text use `**word**`, which will appear as **word**.
 
 ## Footnotes
 
@@ -65,7 +74,10 @@ With each additional footnote within your story, the number should go up one. Fo
 
 To format poetry in this edition, use the following notation:
 
-``
+`- Hold fast to dreams`  
+`- For if dreams die`  
+`- Life is a broken-winged bird`  
+`- That cannot fly.`  
 
 ## Paragraphs
 
@@ -85,9 +97,9 @@ This will appear as:
 
 To create a numbered list with Markdown, use the following notation:
 
-`1. Item 1`
-`2. Item 2`
-`3. Item 3`
+`1. Item 1`   
+`2. Item 2`  
+`3. Item 3`  
 
 Do not indent or add any extra spaces before list items.
 
