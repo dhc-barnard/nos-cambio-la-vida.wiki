@@ -3,9 +3,9 @@
 
 Save a file for each narrative you edit using the standard Jekyll convention of all lowercase with dashes between words (e.g. `your-title.md`). If it's a long title, use your own judgement to shorten it. The files should always be saved with the extension `.md` which indicates that it is a Markdown file. 
 
-## Metadata for Jekyll
+## Metadata
 
-Metadata is information about the text that Jekyll uses to display the information in a consistent way across the website. This information is not written with Markdown (it uses YAML instead), but it is very important to include at the top of each file. Example:
+Metadata, in our case, is information about the text that the website builder (Jekyll) uses and displays in a consistent way across the website. This information is not written with Markdown (it uses [YAML](https://yaml.org/) instead), but it is very important to include at the top of each file. Example:
 
 `---`   
 `layout: narrative`   
@@ -40,6 +40,10 @@ It is rare that you will need to use a heading in formatting a narrative.
 
 ## Italics and Bold
 
+The narratives make frequent use of italics. To italicize a word in Markdown use the following notation: `_word_`. Use the same notation for italicizing large portions of text, for example, like in the biographical note section. The first underscore indicates with italics should start, and the second where it should end. 
+
+To bold text use `**word**`.
+
 ## Footnotes
 
 To create a footnote, use the following notation: 
@@ -59,11 +63,33 @@ With each additional footnote within your story, the number should go up one. Fo
 
 ## Poetry
 
+To format poetry in this edition, use the following notation:
+
+``
+
 ## Paragraphs
+
+Hit `enter` twice to differentiate between paragraphs. If you only hit `enter` once, there will be no line breaks, and the text will run together. Do not use tabs or any indentation at the beginning of paragraphs. 
 
 ## Block Quotations
 
+To create a block quotation use the following notation:
+
+`>"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."` 
+
+This will appear as:
+
+>"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+
 ## Numbered Lists (also called Ordered Lists)
+
+To create a numbered list with Markdown, use the following notation:
+
+`1. Item 1`
+`2. Item 2`
+`3. Item 3`
+
+Do not indent or add any extra spaces before list items.
 
 ## Numbers
 Write out numbers below 100, including ordinal numbers. 
