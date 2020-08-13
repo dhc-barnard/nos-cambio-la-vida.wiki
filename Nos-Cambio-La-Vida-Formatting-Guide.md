@@ -1,6 +1,6 @@
 ## Editing the file
 
-In order to add Markdown to your narrative, you will need to use a plain text editor (NOT Microsoft Word or Google Docs). Macs come with [TextEdit](https://support.apple.com/guide/textedit/welcome/mac) pre-installed, and you can download [Notepad++](https://notepad-plus-plus.org/downloads/) for Windows for free. You can also opt to use an online plain text editor like [EditPad.org](https://www.editpad.org/). 
+In order to add Markdown to your narrative, you will need to use a plain text editor (NOT Microsoft Word or Google Docs). You can download [Notepad++](https://notepad-plus-plus.org/downloads/) for Windows for free. You can also opt to use an online plain text editor like [EditPad.org](https://www.editpad.org/). Macs come with [TextEdit](https://support.apple.com/guide/textedit/welcome/mac) pre-installed, but you need to enable plain text once you've opened TextEdit by going to `Format > Make Plain Text`. 
 
 
 ## Saving the file
