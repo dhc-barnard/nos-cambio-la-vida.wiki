@@ -47,6 +47,10 @@ If you need to use additional sub-headings, the notation is:
 `##### Heading 5`  
 `###### Heading 6`   
 
+## Paragraphs
+
+Hit `enter` twice to differentiate between paragraphs. If you only hit `enter` once, there will be no line breaks, and the text will run together. Do not use tabs or any indentation at the beginning of paragraphs. 
+
 ## Italics and Bold
 
 The narratives make frequent use of italics. To italicize a word in Markdown use the following notation: `_word_`, which will appear as _word_. Use the same notation for italicizing large portions of text, for example, like in the biographical note section. The first underscore indicates with italics should start, and the second where it should end. 
@@ -78,10 +82,6 @@ To format poetry in this edition, use the following notation:
 `- For if dreams die`  
 `- Life is a broken-winged bird`  
 `- That cannot fly.`  
-
-## Paragraphs
-
-Hit `enter` twice to differentiate between paragraphs. If you only hit `enter` once, there will be no line breaks, and the text will run together. Do not use tabs or any indentation at the beginning of paragraphs. 
 
 ## Block Quotations
 
