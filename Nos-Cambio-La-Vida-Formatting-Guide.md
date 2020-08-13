@@ -1,7 +1,13 @@
+## Editing the file
+
+In order to add Markdown to your narrative, you will need to use a plain text editor (NOT Microsoft Word or Google Docs). Macs come with [TextEdit](https://support.apple.com/guide/textedit/welcome/mac) pre-installed, and you can download [Notepad++](https://notepad-plus-plus.org/downloads/) for Windows for free. You can also opt to use an online plain text editor like [EditPad.org](https://www.editpad.org/). 
+
 
 ## Saving the file
 
 Save a file for each narrative you edit using the standard Jekyll convention of all lowercase with dashes between words (e.g. `your-title.md`). If it's a long title, use your own judgement to shorten it. The files should always be saved with the extension `.md` which indicates that it is a Markdown file. 
+
+If you use [EditPad.org](https://www.editpad.org/), the file will initially save as a .txt file. After you have downloaded it, simply rename the file, replacing `".txt"` with `".md"`.
 
 ## Metadata
 
