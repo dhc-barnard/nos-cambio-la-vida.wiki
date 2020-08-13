@@ -76,7 +76,7 @@ The footnote itself should then appear at the end of the document:
 With each additional footnote within your story, the number should go up one. For example, the next footnote in this story would read:
 
 `she works as a maid[^fn2]`   
-`...`
+`...`  
 `[^fn2]: Domestic employee`
 
 
