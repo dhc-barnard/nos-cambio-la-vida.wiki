@@ -22,7 +22,7 @@ Metadata, in our case, is information about the text that the website builder (J
 `order: 2`  
 `---`
 
-The layout should always be `narrative`. Update the image path with the name of the author's image file. Replace the title, author, and bio with information included at the beginning of the text.
+The layout should always be `narrative`. Update the image path with the name of the author's image file and the order with the order in which this narrative appears within the collection. Replace the title, author, and bio with information included at the beginning of the text.
 
 ## Headings
 
