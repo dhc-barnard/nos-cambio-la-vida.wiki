@@ -1,6 +1,6 @@
 ## Editing the file
 
-In order to add Markdown to your narrative, you will need to use a plain text editor (NOT Microsoft Word or Google Docs). You can download [Notepad++](https://notepad-plus-plus.org/downloads/) for Windows for free. You can also opt to use an online plain text editor like [EditPad.org](https://www.editpad.org/). Macs come with [TextEdit](https://support.apple.com/guide/textedit/welcome/mac) pre-installed, but you need to enable plain text once you've opened TextEdit by going to `Format > Make Plain Text`. 
+In order to add Markdown to your narrative, you will need to use a plain text editor (NOT Microsoft Word or Google Docs). You can download [Notepad++](https://notepad-plus-plus.org/downloads/) for Windows for free. You can also use an online plain text editor like [EditPad.org](https://www.editpad.org/). Macs come with [TextEdit](https://support.apple.com/guide/textedit/welcome/mac) pre-installed, but you need to enable plain text once you've opened TextEdit by going to `Format > Make Plain Text`. 
 
 
 ## Saving the file
@@ -16,29 +16,12 @@ Metadata, in our case, is information about the text that the website builder (J
 `---`   
 `layout: narrative`   
 `title: "The Story of a Rose"`  
-`author: Rosa Joseph`  
+`author: Rosa Joseph`
+`image: /assets/img/joseph.jpeg`
+`bio: A short statement about the author found at the top of most narratives.`  
 `---`
 
-The layout should always be `narrative`. Replace the title and author with information from the narrative.
-
-## Biographical Note
-
-Each autobiographical narrative begins with information about the author that is important to retain in this translated, digital edition. Example:
-
-`## Biographical Note`
-
-_`Pedro Luis Novas Firsen (1985) Batey Bombita, Barahona. He attends university. Has two children. He currently works as a substitute teacher in his community.`_
- 
-
-## Horizontal Lines (also known as Horizontal Rules)
-
-Add a horizontal line `---` before and after the biographical note. Example:
-
-`---`  
-`## Biographical Note`
-
-_`Pedro Luis Novas Firsen (1985) Batey Bombita, Barahona. He attends university. Has two children. He currently works as a substitute teacher in his community.`_  
-`---`
+The layout should always be `narrative`. Update the image path with the name of the author's image file. Replace the title, author, and bio with information from the narrative.
 
 ## Headings
 
@@ -59,7 +42,7 @@ Hit `enter` twice to differentiate between paragraphs. If you only hit `enter` o
 
 ## Italics and Bold
 
-The narratives make frequent use of italics. To italicize a word in Markdown use the following notation: `_word_`, which will appear as _word_. Use the same notation for italicizing large portions of text, for example, like in the biographical note section. The first underscore indicates with italics should start, and the second where it should end. 
+The narratives make frequent use of italics. To italicize a word in Markdown use the following notation: `_word_`, which will appear as _word_. Use the same notation for italicizing large portions of text. The first underscore indicates with italics should start, and the second where it should end. 
 
 To bold text use `**word**`, which will appear as **word**.
 
@@ -98,6 +81,10 @@ To create a block quotation use the following notation:
 This will appear as:
 
 >"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+
+## Hyperlinks
+
+To create a hyperlink in markdown use the following notation: `[link text](https://www.link.com)`. For example, `For more information, visit [COPA's website](http://copa.in-ternational/where-we-work/).` will appear as: For more information, visit [COPA's website](http://copa.in-ternational/where-we-work/).
 
 ## Numbered Lists (also called Ordered Lists)
 
