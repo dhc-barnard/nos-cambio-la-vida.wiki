@@ -17,11 +17,11 @@ Metadata, in our case, is information about the text that the website builder (J
 `layout: narrative`   
 `title: "The Story of a Rose"`  
 `author: Rosa Joseph`
-`image: /assets/img/joseph.jpeg`
+`image: /assets/img/joseph.jpeg`  
 `bio: A short statement about the author found at the top of most narratives.`  
 `---`
 
-The layout should always be `narrative`. Update the image path with the name of the author's image file. Replace the title, author, and bio with information from the narrative.
+The layout should always be `narrative`. Update the image path with the name of the author's image file. Replace the title, author, and bio with information included at the beginning of the text.
 
 ## Headings
 
