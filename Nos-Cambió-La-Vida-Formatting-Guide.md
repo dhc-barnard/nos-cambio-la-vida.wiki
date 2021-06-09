@@ -62,6 +62,13 @@ With each additional footnote within your story, the number should go up one. Fo
 `...`  
 `[^fn2]: Domestic employee`
 
+## Hyperlinks
+
+To create a hyperlink in markdown use the following notation: `[link text](https://www.link.com)`. For example, `For more information, visit [COPA's website](http://copa.in-ternational/where-we-work/).` will appear as: For more information, visit [COPA's website](http://copa.in-ternational/where-we-work/).
+
+## Images 
+
+To include images in markdown use the following notation: `![image](/assets/img/image-title.jpeg)`. The image will not display in your Markdown preview, but we will make sure it displays before final publication. 
 
 ## Poetry
 
@@ -81,10 +88,6 @@ To create a block quotation use the following notation:
 This will appear as:
 
 >"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
-
-## Hyperlinks
-
-To create a hyperlink in markdown use the following notation: `[link text](https://www.link.com)`. For example, `For more information, visit [COPA's website](http://copa.in-ternational/where-we-work/).` will appear as: For more information, visit [COPA's website](http://copa.in-ternational/where-we-work/).
 
 ## Numbered Lists (also called Ordered Lists)
 
