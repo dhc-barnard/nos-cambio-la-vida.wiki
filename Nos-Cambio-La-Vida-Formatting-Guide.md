@@ -16,7 +16,7 @@ Metadata, in our case, is information about the text that the website builder (J
 `---`   
 `layout: narrative`   
 `title: "The Story of a Rose"`  
-`author: Rosa Joseph`
+`author: Rosa Joseph`  
 `image: /assets/img/joseph.jpeg`  
 `bio: A short statement about the author found at the top of most narratives.`  
 `---`
