@@ -69,7 +69,7 @@ To create a hyperlink in markdown use the following notation: `[link text](https
 
 ## Images 
 
-To include images in markdown use the following notation: `![image](/assets/img/image-title.jpeg)`. The image will not display in your Markdown preview, but we will make sure it displays before final publication. 
+To include images in markdown use the following notation: `![alt-text](/assets/img/image-title.jpeg)`. Replace "alt-text" with a short description of the photo to make it accessible to screen readers. The image will not display in your Markdown preview, but we will make sure it displays before final publication. 
 
 ## Poetry
 
